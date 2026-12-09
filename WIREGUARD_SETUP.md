@@ -211,6 +211,17 @@ sudo wg show
 
 Sau khi hai tunnel được bật và có lưu lượng, mỗi peer cần hiển thị `latest handshake` gần đây.
 
+Trên máy cá nhân chạy **Ubuntu**, kiểm tra API bằng `curl`:
+
+```bash
+curl -v --connect-timeout 5 http://10.77.0.2:11434/api/tags
+```
+
+Nếu đã cài `nc`, có thể chỉ kiểm tra cổng TCP:
+
+```bash
+nc -vz 10.77.0.2 11434
+```
 Trên máy cá nhân, mở PowerShell:
 
 ```powershell
